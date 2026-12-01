@@ -815,26 +815,6 @@
   },
   {
     "kind": "single",
-    "key": "paris-rain",
-    "name": "巴黎街景 · 雨天",
-    "cat": "短剧",
-    "year": "2026",
-    "lang": "cn",
-    "duration": 26.9,
-    "parts": [
-      {
-        "label": "",
-        "slug": "paris-rain",
-        "full": "assets/video/paris-rain.mp4?v=20261109a",
-        "duration": 26.9
-      }
-    ],
-    "loop": "assets/video/paris-rain.mp4?v=20261109a",
-    "order": 7,
-    "poster": "assets/poster/paris-rain.jpg"
-  },
-  {
-    "kind": "single",
     "key": "wanben-ip",
     "name": "万奔 IP 作品集",
     "cat": "IP设计",
@@ -1160,26 +1140,6 @@
     "image": "assets/ip/ip24.jpg",
     "loop": "",
     "order": 12
-  },
-  {
-    "kind": "single",
-    "key": "huangzhai",
-    "name": "荒宅",
-    "cat": "短剧",
-    "year": "2026",
-    "lang": "cn",
-    "duration": 25.2,
-    "parts": [
-      {
-        "label": "",
-        "slug": "huangzhai",
-        "full": "assets/video/huangzhai.mp4?v=20261109a",
-        "duration": 25.2
-      }
-    ],
-    "loop": "assets/video/huangzhai.mp4?v=20261109a",
-    "order": 9,
-    "poster": "assets/poster/huangzhai.jpg"
   },
   {
     "kind": "collection",
