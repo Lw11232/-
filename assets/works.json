@@ -92,13 +92,15 @@
         "label": "1.0",
         "slug": "zhixu-1",
         "full": "assets/video/zhixu-1.mp4?v=20261109a",
-        "duration": 30
+        "duration": 30,
+        "poster": "assets/poster/zhixu-1.jpg"
       },
       {
         "label": "2.0",
         "slug": "zhixu-2",
         "full": "assets/video/zhixu-2.mp4?v=20261109a",
-        "duration": 30
+        "duration": 30,
+        "poster": "assets/poster/zhixu-2.jpg"
       }
     ],
     "loop": "assets/video/zhixu-1.mp4?v=20261109a",
@@ -198,13 +200,15 @@
         "label": "2.0",
         "slug": "insta-2",
         "full": "assets/video/insta-2.mp4?v=20261109a",
-        "duration": 30
+        "duration": 30,
+        "poster": "assets/poster/insta-2.jpg"
       },
       {
         "label": "3.0",
         "slug": "insta-3",
         "full": "assets/video/insta-3.mp4?v=20261109a",
-        "duration": 30
+        "duration": 30,
+        "poster": "assets/poster/insta-3.jpg"
       }
     ],
     "loop": "assets/video/insta-2.mp4?v=20261109a",
@@ -1923,11 +1927,11 @@
       {
         "label": "",
         "slug": "chongsheng-1",
-        "full": "assets/video/chongsheng-1.mp4?v=20261201a",
+        "full": "assets/video/chongsheng-1.mp4?v=20261201d",
         "duration": 81
       }
     ],
-    "loop": "assets/video/chongsheng-1.mp4?v=20261201a",
+    "loop": "assets/video/chongsheng-1.mp4?v=20261201d",
     "order": 10,
     "poster": "assets/poster/chongsheng-1.jpg"
   },
@@ -1943,11 +1947,11 @@
       {
         "label": "",
         "slug": "chongsheng-2",
-        "full": "assets/video/chongsheng-2.mp4?v=20261201a",
+        "full": "assets/video/chongsheng-2.mp4?v=20261201d",
         "duration": 110
       }
     ],
-    "loop": "assets/video/chongsheng-2.mp4?v=20261201a",
+    "loop": "assets/video/chongsheng-2.mp4?v=20261201d",
     "order": 11,
     "poster": "assets/poster/chongsheng-2.jpg"
   },
@@ -1963,11 +1967,11 @@
       {
         "label": "",
         "slug": "chongsheng-3",
-        "full": "assets/video/chongsheng-3.mp4?v=20261201a",
+        "full": "assets/video/chongsheng-3.mp4?v=20261201d",
         "duration": 61
       }
     ],
-    "loop": "assets/video/chongsheng-3.mp4?v=20261201a",
+    "loop": "assets/video/chongsheng-3.mp4?v=20261201d",
     "order": 12,
     "poster": "assets/poster/chongsheng-3.jpg"
   }

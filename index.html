@@ -2058,7 +2058,9 @@ body.is-revealed .fx__brush{ opacity:1; }
     } else {
       /* 直接流式播放：GitHub Pages 支持 Range(206)，浏览器边下边播、原生进度条可精确拖拽。
          不再预取 Blob / 不再探测 Range，避免大视频被整片重复下载导致「缓存满 · 播不动」。 */
-      lbMedia.innerHTML = '<video src="' + esc(src) + '" poster="' + esc(w.poster || '') + '" controls autoplay playsinline webkit-playsinline preload="auto"></video>';
+      /* 翻到哪一集就用哪一集的专属封面；无 part 级封面时回退卡级封面 */
+      var pp = (ent.part >= 0 && w.parts && w.parts[ent.part] && w.parts[ent.part].poster) ? w.parts[ent.part].poster : (w.poster || '');
+      lbMedia.innerHTML = '<video src="' + esc(src) + '" poster="' + esc(pp) + '" controls autoplay playsinline webkit-playsinline preload="auto"></video>';
       var _lbv = lbMedia.querySelector('video');
       if (_lbv) {
         (function (v) {
@@ -2331,7 +2333,7 @@ body.is-revealed .fx__brush{ opacity:1; }
   });
 
   /* ── 启动 ── */
-  fetch('./assets/works.json?v=20261201c')
+  fetch('./assets/works.json?v=20261201d')
     .then(function (r) { return r.json(); })
     .then(function (d) {
       works = d || [];
