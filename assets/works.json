@@ -37,7 +37,7 @@
     ],
     "loop": "assets/video/chanel.mp4?v=20261109a",
     "order": 2,
-    "poster": "assets/poster/chanel.jpg"
+    "poster": "assets/poster/chanel-prod.jpg"
   },
   {
     "kind": "single",
@@ -57,7 +57,7 @@
     ],
     "loop": "assets/video/rolex.mp4?v=20261109a",
     "order": 3,
-    "poster": "assets/poster/rolex.jpg"
+    "poster": "assets/poster/rolex-prod.jpg"
   },
   {
     "kind": "single",
@@ -71,11 +71,11 @@
       {
         "label": "",
         "slug": "rm055",
-        "full": "assets/video/rm055.mp4?v=20261109a",
+        "full": "assets/video/rm055.mp4?v=20261201g",
         "duration": 31
       }
     ],
-    "loop": "assets/video/rm055.mp4?v=20261109a",
+    "loop": "assets/video/rm055.mp4?v=20261201g",
     "order": 4,
     "poster": "assets/poster/rm055.jpg"
   },
@@ -125,7 +125,7 @@
     ],
     "loop": "assets/video/watch.mp4?v=20261109a",
     "order": 6,
-    "poster": "assets/poster/watch.jpg"
+    "poster": "assets/poster/watch-prod.jpg"
   },
   {
     "kind": "single",
@@ -185,7 +185,7 @@
     ],
     "loop": "assets/video/chuancheng.mp4?v=20261109a",
     "order": 9,
-    "poster": "assets/poster/chuancheng.jpg"
+    "poster": "assets/poster/chuancheng-prod.jpg"
   },
   {
     "kind": "series",
@@ -201,19 +201,19 @@
         "slug": "insta-2",
         "full": "assets/video/insta-2.mp4?v=20261109a",
         "duration": 30,
-        "poster": "assets/poster/insta-2.jpg"
+        "poster": "assets/poster/insta-2-prod.jpg"
       },
       {
         "label": "3.0",
         "slug": "insta-3",
         "full": "assets/video/insta-3.mp4?v=20261109a",
         "duration": 30,
-        "poster": "assets/poster/insta-3.jpg"
+        "poster": "assets/poster/insta-3-prod.jpg"
       }
     ],
     "loop": "assets/video/insta-2.mp4?v=20261109a",
     "order": 10,
-    "poster": "assets/poster/insta.jpg"
+    "poster": "assets/poster/insta-prod.jpg"
   },
   {
     "kind": "single",
@@ -327,11 +327,11 @@
       {
         "label": "",
         "slug": "sanag",
-        "full": "assets/video/sanag.mp4?v=20261109a",
+        "full": "assets/video/sanag.mp4?v=20261201g",
         "duration": 29
       }
     ],
-    "loop": "assets/video/sanag.mp4?v=20261109a",
+    "loop": "assets/video/sanag.mp4?v=20261201g",
     "order": 16,
     "poster": "assets/poster/sanag.jpg"
   },
@@ -347,11 +347,11 @@
       {
         "label": "",
         "slug": "kawasaki",
-        "full": "assets/video/kawasaki.mp4?v=20261109a",
+        "full": "assets/video/kawasaki.mp4?v=20261201g",
         "duration": 60
       }
     ],
-    "loop": "assets/video/kawasaki.mp4?v=20261109a",
+    "loop": "assets/video/kawasaki.mp4?v=20261201g",
     "order": 17,
     "poster": "assets/poster/kawasaki.jpg"
   },
@@ -373,7 +373,7 @@
     ],
     "loop": "assets/video/salomon.mp4?v=20261109a",
     "order": 18,
-    "poster": "assets/poster/salomon.jpg"
+    "poster": "assets/poster/salomon-prod.jpg"
   },
   {
     "kind": "single",
@@ -1913,7 +1913,7 @@
     ],
     "loop": "assets/video/zhenyouxing.mp4?v=20261201a",
     "order": 21,
-    "poster": "assets/poster/zhenyouxing.jpg"
+    "poster": "assets/poster/zhenyouxing-prod.jpg"
   },
   {
     "kind": "single",
