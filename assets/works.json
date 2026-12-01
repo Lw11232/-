@@ -1890,5 +1890,125 @@
     "loop": "assets/video/shupian.mp4?v=20261109a",
     "order": 9,
     "poster": "assets/poster/koubo-shupian.jpg"
+  },
+  {
+    "kind": "single",
+    "key": "omoway-ding",
+    "name": "OMOWAY · 定",
+    "cat": "TVC广告",
+    "year": "2026",
+    "lang": "cn",
+    "duration": 27,
+    "parts": [
+      {
+        "label": "",
+        "slug": "omoway-ding",
+        "full": "assets/video/omoway-ding.mp4?v=20261201a",
+        "duration": 27
+      }
+    ],
+    "loop": "assets/video/omoway-ding.mp4?v=20261201a",
+    "order": 19,
+    "poster": "assets/poster/omoway-ding.jpg"
+  },
+  {
+    "kind": "single",
+    "key": "omoway-kua",
+    "name": "OMOWAY · 快，稳得住",
+    "cat": "TVC广告",
+    "year": "2026",
+    "lang": "cn",
+    "duration": 13,
+    "parts": [
+      {
+        "label": "",
+        "slug": "omoway-kua",
+        "full": "assets/video/omoway-kua.mp4?v=20261201a",
+        "duration": 13
+      }
+    ],
+    "loop": "assets/video/omoway-kua.mp4?v=20261201a",
+    "order": 20,
+    "poster": "assets/poster/omoway-kua.jpg"
+  },
+  {
+    "kind": "single",
+    "key": "zhenyouxing",
+    "name": "珍贵有形",
+    "cat": "TVC广告",
+    "year": "2026",
+    "lang": "cn",
+    "duration": 20,
+    "parts": [
+      {
+        "label": "",
+        "slug": "zhenyouxing",
+        "full": "assets/video/zhenyouxing.mp4?v=20261201a",
+        "duration": 20
+      }
+    ],
+    "loop": "assets/video/zhenyouxing.mp4?v=20261201a",
+    "order": 21,
+    "poster": "assets/poster/zhenyouxing.jpg"
+  },
+  {
+    "kind": "single",
+    "key": "chongsheng-1",
+    "name": "重生十年的缘分 · 第一集",
+    "cat": "短剧",
+    "year": "2026",
+    "lang": "cn",
+    "duration": 81,
+    "parts": [
+      {
+        "label": "",
+        "slug": "chongsheng-1",
+        "full": "assets/video/chongsheng-1.mp4?v=20261201a",
+        "duration": 81
+      }
+    ],
+    "loop": "assets/video/chongsheng-1.mp4?v=20261201a",
+    "order": 10,
+    "poster": "assets/poster/chongsheng-1.jpg"
+  },
+  {
+    "kind": "single",
+    "key": "chongsheng-2",
+    "name": "重生十年的缘分 · 第二集",
+    "cat": "短剧",
+    "year": "2026",
+    "lang": "cn",
+    "duration": 110,
+    "parts": [
+      {
+        "label": "",
+        "slug": "chongsheng-2",
+        "full": "assets/video/chongsheng-2.mp4?v=20261201a",
+        "duration": 110
+      }
+    ],
+    "loop": "assets/video/chongsheng-2.mp4?v=20261201a",
+    "order": 11,
+    "poster": "assets/poster/chongsheng-2.jpg"
+  },
+  {
+    "kind": "single",
+    "key": "chongsheng-3",
+    "name": "重生十年的缘分 · 第三集",
+    "cat": "短剧",
+    "year": "2026",
+    "lang": "cn",
+    "duration": 61,
+    "parts": [
+      {
+        "label": "",
+        "slug": "chongsheng-3",
+        "full": "assets/video/chongsheng-3.mp4?v=20261201a",
+        "duration": 61
+      }
+    ],
+    "loop": "assets/video/chongsheng-3.mp4?v=20261201a",
+    "order": 12,
+    "poster": "assets/poster/chongsheng-3.jpg"
   }
 ]
